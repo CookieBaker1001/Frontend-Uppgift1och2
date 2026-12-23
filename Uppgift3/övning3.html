@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="övning3.css">
     <title>Parkeringsgaraget - SmartParking AB</title>
     <meta name="description" content="En live-vy av garageplan A med information om priser och regler. 
         Integrerad användarvänlighet i form av enkel navigation och responsiv design. | SmartParking AB">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="övning3.css">
+    <link rel="icon" href="data:,">
 </head>
 <body>
 
     <header id="header-section">
         <h1 class="logo">SmartParking Live</h1>
-        <nav class="menu-links">
+        <nav class="menu-links" aria-label="Navigeringsmeny">
             <a href="#karta">Karta</a>
             <a href="#info">Info</a>
         </nav>
@@ -19,26 +23,26 @@
 
     <main id="content-area">
         
-        <section class="garage-container">
-            <h4>Live-vy: Garageplan A</h4>
+        <section class="garage-container" aria-labelledby="garage-heading">
+            <h2 id="garage-heading">Live-vy: Garageplan A</h2>
             <p>Klicka på en ruta för att se detaljer.</p>
 
-            <group class="floor-layout">
-                <item class="spot">🚗</item>
-                <item class="spot">🚗</item>
-                <item class="spot"></item>
-                <item class="spot">🚗</item>
-            </group>
+            <div class="floor-layout" aria-label="Garageplan A">
+                <div class="spot" tabindex="0" aria-label="parkeringsplats 1: Upptagen">🚗</div>
+                <div class="spot" tabindex="0" aria-label="parkeringsplats 2: Upptagen">🚗</div>
+                <div class="spot" tabindex="0" aria-label="parkeringsplats 3: Ledig"></div>
+                <div class="spot" tabindex="0" aria-label="parkeringsplats 4: Upptagen">🚗</div>
+            </div>
         </section>
 
-        <section class="info-sidebar">
-            <h5>Priser och Regler</h5>
+        <section class="info-sidebar" aria-label="Information om priser och regler">
+            <h2>Priser och Regler</h2>
             <p>Standardtaxa: 20kr/h. Orangea streckade linjer visar zongränsen.</p>
         </section>
 
     </main>
 
-    <footer id="footer-area">
+    <footer id="footer-area" aria-label="Fotnot">
         <p>© 2026 SmartParking AB</p>
     </footer>
 
