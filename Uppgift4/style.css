@@ -1,0 +1,45 @@
+body {
+    font-family: Montserrat, sans-serif;
+    font-weight: bold;
+}
+
+header {
+    font-size: 1.5rem;
+}
+
+main {
+    text-align: center;
+}
+
+footer {
+    font-size: 1.25rem;
+}
+
+.card {
+    background-color: #f0f0f0;
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    border-left: 4px solid #5e58ff;
+}
+
+#card-error {
+    border-left: 4px solid #eb0a0a;
+}
+
+#sidebar {
+    background-color: #eaeaea;
+    border-right: 3.5px solid #ccc;
+    padding: 1rem;
+}
+
+#main-content {
+    padding: 3rem;
+}
+
+.bottom-card {
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    justify-content: space-evenly;
+}
