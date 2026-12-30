@@ -39,7 +39,8 @@ footer {
 
 .bottom-card {
     background-color: #f0f0f0;
-    border-radius: 5px;
+    border-radius: 10px;
     border: 2px solid #ccc;
-    justify-content: space-evenly;
+    justify-content: space-between;
+    padding: 1rem;
 }
